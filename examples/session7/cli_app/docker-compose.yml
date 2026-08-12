@@ -1,0 +1,7 @@
+
+services:
+  cli_app:
+    build: .
+    entrypoint: python /app/cli_app/cli.py /app/example.txt
+    volumes:
+      - C:\\Users\\nnlet\\work\\training360\\python_ci_cd\\examples\\session7\\example.txt:/app/example.txt
